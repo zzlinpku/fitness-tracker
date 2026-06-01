@@ -1,0 +1,16 @@
+name = "fitness-tracker-api"
+main = "src/index.ts"
+compatibility_date = "2025-06-01"
+
+# D1 数据库绑定
+[[d1_databases]]
+binding = "DB"
+database_name = "fitness-db"
+database_id = "c34230e7-b348-4223-9e6e-d85f9f855af5"
+
+# 静态资源（前端 SPA）
+[assets]
+directory = "./dist"
+
+[observability]
+enabled = true
